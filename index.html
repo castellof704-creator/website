@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cybersecurity & Penetration Testing</title>
+  <meta name="description" content="Professional cybersecurity, ethical hacking, and penetration testing services." />
+  <style>
+    :root {
+      --bg-dark: #0b0f19;
+      --bg-light: #11162a;
+      --accent: #4f8cff;
+      --text-main: #e6e8f0;
+      --text-muted: #9aa1c7;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Inter, Arial, sans-serif;
+    }
+
+    body {
+      background:
+        linear-gradient(180deg, rgba(11, 15, 25, 0.9), rgba(17, 22, 42, 0.95)),
+        url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 80px 20px 60px;
+      text-align: center;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: var(--text-muted);
+      max-width: 700px;
+      margin: auto;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 70px 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 14px;
+      padding: 30px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    }
+
+    .card h3 {
+      margin-bottom: 12px;
+      color: var(--accent);
+      font-size: 1.3rem;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .about p {
+      max-width: 850px;
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    .cta {
+      text-align: center;
+      padding: 80px 20px;
+      background: radial-gradient(circle at top, rgba(79, 140, 255, 0.15), transparent 60%);
+    }
+
+    .cta h2 {
+      font-size: 2.2rem;
+      margin-bottom: 15px;
+    }
+
+    .cta p {
+      color: var(--text-muted);
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 32px;
+      border-radius: 30px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn:hover {
+      background: #3b74e0;
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    footer span {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Cybersecurity & Ethical Hacking</h1>
+    <p>
+      Protecting digital assets through professional penetration testing,
+      ethical hacking, and advanced security assessments.
+    </p>
+  </header>
+
+  <section>
+    <div class="grid">
+      <div class="card">
+        <h3>Penetration Testing</h3>
+        <p>
+          Authorized simulations of real-world cyber attacks to identify
+          vulnerabilities before malicious actors do.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Ethical Hacking</h3>
+        <p>
+          Security testing performed within legal and ethical boundaries to
+          strengthen systems, networks, and applications.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Security Audits</h3>
+        <p>
+          Comprehensive reviews of infrastructure, configurations, and
+          policies to ensure compliance and resilience.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Threat Analysis</h3>
+        <p>
+          Identification of attack vectors, risk assessment, and actionable
+          mitigation strategies.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <h2 style="margin-bottom: 20px;">About Our Cybersecurity Services</h2>
+    <p>
+      We provide professional cybersecurity consulting, ethical hacking, and
+      penetration testing services for businesses, startups, and organizations.
+      Our mission is to help companies protect sensitive data, digital assets,
+      and critical infrastructure from modern cyber threats.
+    </p>
+    <p style="margin-top: 15px;">
+      All security testing is performed strictly under written authorization
+      and within legal and ethical boundaries. We do not offer illegal hacking,
+      social engineering against private individuals, account takeovers, or
+      unauthorized system access. Our work follows industry best practices and
+      focuses on risk reduction, compliance, and long-term security improvement.
+    </p>
+    <p style="margin-top: 15px;">
+      Our approach is aligned with common standards such as OWASP, NIST, and
+      ISO/IEC security principles, making our services suitable for companies
+      that require transparency, documentation, and audit-ready results.
+    </p>
+  </section>
+
+  <section>
+    <h2 style="margin-bottom: 25px;">Services for Companies</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Web & Application Security Testing</h3>
+        <p>
+          Identification of vulnerabilities in web applications, APIs, and
+          backend systems, including authentication issues, data exposure,
+          and misconfigurations.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Network & Infrastructure Testing</h3>
+        <p>
+          Assessment of internal and external networks to detect weak points
+          in firewalls, servers, cloud environments, and access controls.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Risk & Compliance Support</h3>
+        <p>
+          Support for security policies, risk analysis, and technical controls
+          to help organizations meet regulatory and compliance requirements.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Reporting & Remediation Guidance</h3>
+        <p>
+          Clear, professional reports with technical findings, business impact
+          explanations, and practical remediation recommendations.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 style="margin-bottom: 20px;">Legal & Ethical Notice</h2>
+    <p style="max-width: 900px; color: var(--text-muted);">
+      We exclusively provide defensive cybersecurity services. No services are
+      offered for hacking personal accounts, bypassing security protections,
+      accessing systems without permission, or any activity that violates
+      applicable laws. Engagements require explicit written authorization from
+      the system owner prior to any testing.
+    </p>
+  </section>
+
+  <section class="cta">
+    <h2>Security Through Knowledge</h2>
+    <p>
+      Proactive testing today prevents critical breaches tomorrow.
+    </p>
+    <a href="#" class="btn">Contact for Assessment</a>
+  </section>
+
+  <footer>
+    <div style="margin-bottom: 10px;">
+      <strong>Imprint / Impressum</strong><br />
+      Frank Palmer<br />
+      Email: frankpalmer@gmail.com
+    </div>
+    <div style="margin-top: 10px;">
+      © 2026 <span>Cybersecurity</span>. Ethical. Legal. Professional
+
+</body>
+</html>
